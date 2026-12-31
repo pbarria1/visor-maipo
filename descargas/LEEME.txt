@@ -1,0 +1,13 @@
+Datos del visor de la cuenca del río Maipo (HidroSocioLab, Universidad de Chile).
+
+visor_cuenca_maipo.gpkg + visor_cuenca_maipo.qgz: proyecto QGIS (abrir el .qgz con QGIS 3.x o 4.x; el .gpkg debe quedar en la misma carpeta).
+  Capas en WGS84 / UTM huso 19S (EPSG:32719), sin simplificar. Incluye las tablas de bioindicadores y metales.
+visor_cuenca_maipo_capas.kmz: todas las capas para Google Earth (WGS84 geográficas).
+visor_cuenca_maipo_fichas.kmz: puntos con ficha de bioindicadores y metales para Google Earth.
+visor_cuenca_maipo_datos.xlsx: tablas de puntos, estaciones, bioindicadores y metales.
+
+Fuentes: DGA (BNA, red de calidad de aguas), MMA (estaciones NSCA), SEREMI de Medio Ambiente RM (informes CAB41-45),
+Proyecto Líneas de Base Públicas, catastro de canales CNR, KMZ del titular, actas SMA, OpenStreetMap.
+Unidades: metales en mg/L, sulfato en mg SO4/L, pH en unidades de pH. <x = bajo el límite de detección x.
+Umbrales: riego NCh 1333 (pH fuera de 5,5-9,0); agua potable NCh 409/1; solo Cu total, As total, sulfato y pH.
+Uso de referencia: no reemplaza los datos oficiales de cada institución.
